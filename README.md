@@ -4,7 +4,7 @@ Books, moves and cancels appointments from plain chat messages. Built with n8n, 
 
 **Status:** working prototype, tested on a personal test calendar. It has not been used by any real clinic.
 
-![n8n Workflow](./preview.webp)
+![n8n Workflow](https://raw.githubusercontent.com/pucaluca/Scheduling-AI-Automation-Project/main/preview.webp)
 
 **Demo video:** https://youtu.be/6tEopTdoSe0
 
@@ -66,7 +66,7 @@ Found two more problems. The time check could accept a wrong hour when the same 
 
 18 passed, 2 failed (90% by my scoring). The calendar was checked after every message.
 
-- - Workflow version tested: v2
+- Workflow version tested: v2
 - Average run time: 74 s per message (median 74 s, range 40 to 114 s)
 - "Pass" means the right action happened on the calendar. Two delete replies said only "Appointment has been deleted" instead of naming the appointment.
 - One test confirmed a known limitation: a date that has already passed (`oct 30`) is booked for next year.

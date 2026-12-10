@@ -4,7 +4,7 @@ Books, moves and cancels appointments from plain chat messages. Built with n8n, 
 
 **Status:** working prototype, tested on a personal test calendar. It has not been used by any real clinic.
 
-![n8n Workflow](https://raw.githubusercontent.com/pucaluca/Scheduling-AI-Automation-Project/main/preview.webp)
+![n8n Workflow](./preview%20n8n.png)
 
 **Demo video:** https://youtu.be/6tEopTdoSe0
 

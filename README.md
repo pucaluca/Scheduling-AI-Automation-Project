@@ -32,7 +32,7 @@ flowchart LR
 - An update or delete only runs when exactly one calendar event matches.
 - If the model's output does not fit the required format, the bot replies with a polite message instead of failing.
 
-The workflow has 18 nodes: Chat Trigger, Basic LLM Chain, Structured Output Parser, two Code nodes, two Switch nodes, four Google Calendar nodes and six reply nodes.
+The workflow has 18 nodes: Chat Trigger, Basic LLM Chain, Ollama Model, Structured Output Parser, two Code nodes, two Switch nodes, four Google Calendar nodes and six reply nodes.
 
 ## Versions
 
@@ -40,8 +40,7 @@ The workflow has 18 nodes: Chat Trigger, Basic LLM Chain, Structured Output Pars
 |---|---|---|
 | v1 | n8n AI Agent with 3 Google Calendar tools | Each action worked at least once, but tool calling was unreliable |
 | v2 | Extract with the LLM, decide in code | Add, update and delete verified on a real calendar |
-| v2.1 | v2 plus three fixes found by offline testing | Included in this repo |
-
+| v2.1 | v2 plus fixes from Round 1 and offline testing | Included in this repo |
 ## Test results
 
 Round 1 and Round 2 used different messages, so their pass rates are not directly comparable. Both logs are view-only Google Sheets: [Round 1 log](https://docs.google.com/spreadsheets/d/1n5opvJVYrDWEY_SDZ_oisnnAWAitS1b-UQ_AYPLItmc/edit?usp=sharing) and [Round 2 log](https://docs.google.com/spreadsheets/d/1atlVX_qTGUPRPHF_U_bmJS5c4Dus8sYZ8oz7yfi3h2s/edit?usp=sharing).
@@ -66,7 +65,7 @@ Found two more problems. The time check could accept a wrong hour when the same 
 
 18 passed, 2 failed (90% by my scoring). The calendar was checked after every message.
 
-- Workflow version tested: v2
+- Workflow version tested: v2.1 (the delete reply was changed afterwards to name the appointment)
 - Average run time: 74 s per message (median 74 s, range 40 to 114 s)
 - "Pass" means the right action happened on the calendar. Two delete replies said only "Appointment has been deleted" instead of naming the appointment.
 - One test confirmed a known limitation: a date that has already passed (`oct 30`) is booked for next year.

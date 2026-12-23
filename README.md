@@ -140,3 +140,5 @@ The first reply can take a minute or more on a laptop. Close heavy apps while te
 Built by Nguyen Xuan Khoi - Luca Nguyen. I used an AI assistant for guidance and code suggestions. I built and connected the workflow, ran and logged the tests, and found and diagnosed the failures described above, including the wrong-year dates and the invented booking.
 
 **This project is a prototype and is not medical advice.**
+
+© 2026 Nguyen Xuan Khoi - Luca Nguyen. All rights reserved. You are welcome to read this code to review or learn from it, and to import the workflow to try it yourself. Please ask me before copying or reusing it in your own project.
